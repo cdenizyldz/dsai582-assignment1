@@ -1,0 +1,65 @@
+{
+  "zero_shot": {
+    "accuracy": 0.5,
+    "correct": 5,
+    "n": 10,
+    "total_tokens": 2309,
+    "model_calls": 10,
+    "seconds": 14.7
+  },
+  "four_shot": {
+    "accuracy": 0.6,
+    "correct": 6,
+    "n": 10,
+    "total_tokens": 1577,
+    "model_calls": 10,
+    "seconds": 12.7
+  },
+  "self_consistency": {
+    "accuracy": 0.5,
+    "correct": 5,
+    "n": 10,
+    "total_tokens": 5316,
+    "model_calls": 40,
+    "seconds": 28.7
+  },
+  "reflection": {
+    "accuracy": 0.6,
+    "correct": 6,
+    "n": 10,
+    "total_tokens": 2612,
+    "model_calls": 20,
+    "seconds": 13.9,
+    "changed": 0,
+    "wrong_to_right": 0,
+    "right_to_wrong": 0
+  },
+  "calculator_agent": {
+    "accuracy": 0.3,
+    "correct": 3,
+    "n": 10,
+    "total_tokens": 743,
+    "model_calls": 12,
+    "seconds": 6.7,
+    "calculator_calls": 2,
+    "calculator_errors": 0,
+    "stop_reasons": {
+      "no_answer_line": 8,
+      "answer": 2
+    }
+  },
+  "_meta": {
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "split": "dev",
+    "device": "cuda",
+    "torch": "2.14.1+cu130",
+    "gpu": "Tesla T4",
+    "seconds": 76.6,
+    "seed": 2026705036,
+    "sc": {
+      "samples": 4,
+      "temperature": 0.7,
+      "top_p": 0.95
+    }
+  }
+}

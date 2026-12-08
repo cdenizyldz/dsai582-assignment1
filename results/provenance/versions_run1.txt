@@ -1,0 +1,5 @@
+accelerate==1.16.0
+datasets==5.2.0
+torch==2.14.1+cu130
+transformers==5.27.0
+GPU 0: Tesla T4 (UUID: GPU-493341d8-b657-a335-6515-67e7cc71f370)

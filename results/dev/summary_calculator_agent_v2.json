@@ -1,0 +1,31 @@
+{
+  "calculator_agent_v2": {
+    "accuracy": 0.1,
+    "correct": 1,
+    "n": 10,
+    "total_tokens": 1266,
+    "model_calls": 24,
+    "seconds": 16.3,
+    "format_reminders": 8,
+    "calculator_calls": 6,
+    "calculator_errors": 0,
+    "stop_reasons": {
+      "answer": 5,
+      "no_answer_line": 5
+    }
+  },
+  "_meta": {
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "split": "dev",
+    "device": "cuda",
+    "torch": "2.14.1+cu130",
+    "gpu": "Tesla T4",
+    "seconds": 16.3,
+    "seed": 2026705036,
+    "sc": {
+      "samples": 4,
+      "temperature": 0.7,
+      "top_p": 0.95
+    }
+  }
+}
